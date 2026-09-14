@@ -1452,6 +1452,10 @@ button.adminlink:hover { border-color: var(--accent); }
    eye lands on what is coming rather than on the words announcing it. */
 .soonbox-lead { align-self: flex-start; }
 .soonbox-main { align-self: center; }
+/* The school named inside the box is a real link, but it borrows the box's
+   own colour and glow rather than the site's default link teal — it is one
+   phrase, not a link sitting inside other text. */
+.soonbox-main a { color: inherit; }
 
 /* Everything else on the page turns white on the dark fill. This one lights
    up instead — it is the only thing here that is a promise rather than a fact,
@@ -1460,13 +1464,14 @@ button.adminlink:hover { border-color: var(--accent); }
    #ffd766 rather than the coin gold: on the accent-2 ground the coin reads
    7.4:1 against 4.5:1, and a glow that has to be squinted at is not one. */
 .soonbox:hover,
-.soonbox:hover span {
+.soonbox:hover span,
+.soonbox:hover a {
   color: #ffd766;
   text-shadow:
     0 0 4px rgba(255, 215, 102, 0.75),
     0 0 14px rgba(255, 215, 102, 0.45);
 }
-.soonbox span { transition: color 0.12s ease, text-shadow 0.18s ease; }
+.soonbox span, .soonbox a { transition: color 0.12s ease, text-shadow 0.18s ease; }
 .home-main, .home-rail { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 
 @media (min-width: 760px) {
