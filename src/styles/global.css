@@ -528,7 +528,7 @@ a.tier:hover .coin-edge { filter: brightness(0.9); }
 /* The dirham coin used as the "What schools cost" heading icon — a frontal
    face of the same coin the stack above is built from, so the two read as
    one symbol rather than two different ideas of money on one page. */
-.coin-ico { flex: none; width: 16px; height: 16px; }
+.coin-ico { flex: none; width: 32px; height: 32px; }
 .coin-ico svg { display: block; width: 100%; height: 100%; }
 .coin-ico-face { fill: var(--coin); stroke: var(--coin-rim); stroke-width: 1.2; }
 .coin-ico-mark {
