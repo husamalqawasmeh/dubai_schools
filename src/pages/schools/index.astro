@@ -473,6 +473,7 @@ const title = activeBits.length
   }
 
   q.addEventListener("input", apply);
+  sortSel.addEventListener("change", sortCards);
 
   const clearAll = document.getElementById("clearall") as HTMLButtonElement;
   clearAll.addEventListener("click", () => {
@@ -482,8 +483,10 @@ const title = activeBits.length
     for (const g of document.querySelectorAll<HTMLElement>(".multi-kids")) g.hidden = true;
     for (const t of document.querySelectorAll(".grp-name")) t.setAttribute("aria-expanded", "false");
     for (const d of document.querySelectorAll<HTMLDetailsElement>(".multi")) d.open = false;
+    sortSel.value = "";
     syncParents();
     apply();
+    sortCards();
   });
 
   for (const f of facets) {
