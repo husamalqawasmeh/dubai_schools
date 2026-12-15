@@ -211,16 +211,10 @@ export const POST: APIRoute = async ({ request }) => {
             const detail = await res.text().catch(() => "");
             console.error("[api/chat]", res.status, detail.slice(0, 300));
             if (!sent) {
-              // A key or a quota problem is ours to fix and the fallback would
-              // only hide it. Anything else is worth trying the other model
-              // for, since the visitor is waiting either way.
-              const ours = res.status === 401 || res.status === 429;
-              const text = ours
-                ? res.status === 401
-                  ? "The assistant's API key is not valid."
-                  : "The assistant is busy. Try again in a moment."
-                : await fallback(message, history);
-              controller.enqueue(encoder.encode(text));
+              // Even a dead key (401) or quota (429) falls back: the status is
+              // logged above for us, and the visitor still gets an answer
+              // instead of an error about our configuration.
+              controller.enqueue(encoder.encode(await fallback(message, history)));
               sent = true;
             }
             break;
