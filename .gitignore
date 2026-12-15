@@ -9,6 +9,7 @@
 
 # generated seed SQL (regenerate with: npm run db:seed / db:seed:fees)
 /.seed.sql
+/.khda-sync.sql
 /.grade-fees.sql
 
 # env files

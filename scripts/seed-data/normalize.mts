@@ -124,7 +124,11 @@ const GRADE_ACRONYMS = new Set(["FS", "KG", "ECC", "IB", "US", "UK", "PYP", "MYP
 export function formatGradeRange(raw: string): string {
   return raw
     .replace(/\\/g, "/")
-    .trim()
+    // KHDA pads multi-part ranges with empty pieces: ",FS 1 - Year 13", "- ,…", "-".
+    .split(",")
+    .map((p) => p.trim())
+    .filter((p, i, all) => p && p !== "-" && all.indexOf(p) === i)
+    .join(", ")
     .toLowerCase()
     .replace(/[a-z]+/g, (word) =>
       GRADE_ACRONYMS.has(word.toUpperCase())

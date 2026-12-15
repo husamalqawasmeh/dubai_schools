@@ -18,24 +18,6 @@
     "phone": "97143400888"
   },
   {
-    "slug": "al-basateen-private-nursery",
-    "name": "Al Basateen Private Nursery",
-    "area": "Al Khwaneej First",
-    "curricula": [
-      "UAE MOE"
-    ],
-    "khdaRating": "Good",
-    "feeMinAED": 8009,
-    "feeMaxAED": 8009,
-    "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "KG 1 - KG 2",
-    "website": "",
-    "address": "Al Khwaneej First, Dubai",
-    "description": "UAE MOE curriculum school in Al Khwaneej First, serving KG 1 - KG 2. Rated Good in its latest KHDA inspection.",
-    "khdaId": "341",
-    "phone": "97142892261"
-  },
-  {
     "slug": "al-diyafah-high-school",
     "name": "Al Diyafah High School L.L.C",
     "area": "Al Nahda Second",
@@ -87,7 +69,7 @@
     "address": "Nadd al Shiba Fourth, Dubai",
     "description": "British curriculum school in Nadd al Shiba Fourth.",
     "khdaId": "5604",
-    "phone": "043231618"
+    "phone": "508420757"
   },
   {
     "slug": "al-ghaf-private-school",
@@ -328,17 +310,16 @@
     "name": "Ambassador International Academy L.L.C",
     "area": "Al Qouz Second",
     "curricula": [
-      "IB",
-      "British"
+      "IB"
     ],
     "khdaRating": "Good",
     "feeMinAED": 46170,
     "feeMaxAED": 93297,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "ECC (2-3) - Grade 11,Grade 9 - Grade 9",
+    "gradeRange": "ECC (2-3) - Grade 11, Grade 9 - Grade 9",
     "website": "https://www.aiadubai.com",
     "address": "Al Qouz Second, Dubai",
-    "description": "IB and British curriculum school in Al Qouz Second, serving ECC (2-3) - Grade 11,Grade 9 - Grade 9. Rated Good in its latest KHDA inspection.",
+    "description": "IB curriculum school in Al Qouz Second, serving ECC (2-3) - Grade 11, Grade 9 - Grade 9. Rated Good in its latest KHDA inspection.",
     "khdaId": "5526",
     "phone": "045806999"
   },
@@ -353,10 +334,10 @@
     "feeMinAED": 0,
     "feeMaxAED": 0,
     "feeNote": "Fees not published by KHDA",
-    "gradeRange": "Pre Primary - Grade 12",
+    "gradeRange": "ECC (1-2) - Grade 9",
     "website": "",
     "address": "Mankhool, Dubai",
-    "description": "IB curriculum school in Mankhool, serving Pre Primary - Grade 12.",
+    "description": "IB curriculum school in Mankhool, serving ECC (1-2) - Grade 9.",
     "khdaId": "5616"
   },
   {
@@ -556,6 +537,23 @@
     "description": "British curriculum school in Al Furjan, serving FS 1 - Year 9. Rated Good in its latest KHDA inspection.",
     "khdaId": "5567",
     "phone": "056679058"
+  },
+  {
+    "slug": "ash-mount-school",
+    "name": "Ash Mount School L.L.C",
+    "area": "Mudon",
+    "curricula": [
+      "IB"
+    ],
+    "khdaRating": "Not rated",
+    "feeMinAED": 0,
+    "feeMaxAED": 0,
+    "feeNote": "Fees not published by KHDA",
+    "gradeRange": "",
+    "website": "",
+    "address": "Mudon, Dubai",
+    "description": "IB curriculum school in Mudon.",
+    "khdaId": "5622"
   },
   {
     "slug": "australian-international-school-dubai",
@@ -790,24 +788,6 @@
     "khdaId": "5560"
   },
   {
-    "slug": "clarion-school",
-    "name": "Clarion School L.L.C",
-    "area": "Al Qouz First",
-    "curricula": [
-      "American"
-    ],
-    "khdaRating": "Good",
-    "feeMinAED": 42080,
-    "feeMaxAED": 94680,
-    "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "ECC (1-2) - Grade 8",
-    "website": "https://www.clarionschooldubai.com",
-    "address": "Al Qouz First, Dubai",
-    "description": "American curriculum school in Al Qouz First, serving ECC (1-2) - Grade 8. Rated Good in its latest KHDA inspection.",
-    "khdaId": "5484",
-    "phone": "97144073000"
-  },
-  {
     "slug": "collegiate-international-school",
     "name": "Collegiate International School",
     "area": "Umm Suqeim Third",
@@ -819,10 +799,10 @@
     "feeMinAED": 38572,
     "feeMaxAED": 70630,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "Grade 9 - Grade 12,Pre Primary - Grade 12",
+    "gradeRange": "Grade 9 - Grade 12, Pre Primary - Grade 12",
     "website": "",
     "address": "Umm Suqeim Third, Dubai",
-    "description": "American and IB curriculum school in Umm Suqeim Third, serving Grade 9 - Grade 12,Pre Primary - Grade 12. Rated Good in its latest KHDA inspection.",
+    "description": "American and IB curriculum school in Umm Suqeim Third, serving Grade 9 - Grade 12, Pre Primary - Grade 12. Rated Good in its latest KHDA inspection.",
     "khdaId": "4404",
     "phone": "97144271400"
   },
@@ -885,14 +865,14 @@
     "name": "Deira International School",
     "area": "Dubai Festival City",
     "curricula": [
-      "IB",
-      "British"
+      "British",
+      "IB"
     ],
     "khdaRating": "Outstanding",
     "feeMinAED": 43592,
     "feeMaxAED": 89889,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "FS 1 - Year 11,Year 12 - Year 13",
+    "gradeRange": "FS 1 - Year 11, Year 12 - Year 13",
     "website": "https://www.disdubai.ae",
     "address": "Dubai Festival City, Dubai",
     "description": "IB World School in Deira offering the full continuum, one of the few international options on that side of the city.",
@@ -1109,7 +1089,7 @@
     "address": "Al Safouh First, Dubai",
     "description": "A long-established British curriculum secondary school in Al Sufouh, known for strong academic results and a selective admissions process.",
     "khdaId": "192",
-    "phone": "97143999111"
+    "phone": "043999111"
   },
   {
     "slug": "dubai-english-speaking-school",
@@ -1188,17 +1168,17 @@
     "name": "Dubai Heights Academy",
     "area": "Al Barsha Second",
     "curricula": [
-      "IB",
-      "British"
+      "British",
+      "IB"
     ],
     "khdaRating": "Very Good",
     "feeMinAED": 47570,
     "feeMaxAED": 90741,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "FS 1 - Year 12,FS 1 - Year 4",
+    "gradeRange": "FS 1 - Year 12, FS 1 - Year 4",
     "website": "https://www.dubaiheightsacademy.com",
     "address": "Al Barsha Second, Dubai",
-    "description": "IB and British curriculum school in Al Barsha Second, serving FS 1 - Year 12,FS 1 - Year 4. Rated Very Good in its latest KHDA inspection.",
+    "description": "British and IB curriculum school in Al Barsha Second, serving FS 1 - Year 12, FS 1 - Year 4. Rated Very Good in its latest KHDA inspection.",
     "khdaId": "5497",
     "phone": "043563333"
   },
@@ -1230,10 +1210,10 @@
     "feeMinAED": 43946,
     "feeMaxAED": 79696,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "KG 1 - Grade 13,",
+    "gradeRange": "KG 1 - Grade 13",
     "website": "https://www.diadubai.com",
     "address": "Emirates Hills, Dubai",
-    "description": "IB curriculum school in Emirates Hills, serving KG 1 - Grade 13,. Rated Outstanding in its latest KHDA inspection.",
+    "description": "IB curriculum school in Emirates Hills, serving KG 1 - Grade 13. Rated Outstanding in its latest KHDA inspection.",
     "khdaId": "285",
     "phone": "97143684111"
   },
@@ -1302,10 +1282,10 @@
     "feeMinAED": 11681,
     "feeMaxAED": 18624,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "KG 1 - Grade 12,KG 1 - Grade 12",
+    "gradeRange": "KG 1 - Grade 12",
     "website": "https://www.dmes.ae",
     "address": "Al Mizhar First, Dubai",
-    "description": "American and UAE MOE curriculum school in Al Mizhar First, serving KG 1 - Grade 12,KG 1 - Grade 12. Rated Acceptable in its latest KHDA inspection.",
+    "description": "American and UAE MOE curriculum school in Al Mizhar First, serving KG 1 - Grade 12. Rated Acceptable in its latest KHDA inspection.",
     "khdaId": "313",
     "phone": "042885115"
   },
@@ -1486,15 +1466,15 @@
     "address": "Deira, Dubai",
     "description": "Indian curriculum school in Deira, serving Pre Primary - Grade 12. Rated Acceptable in its latest KHDA inspection.",
     "khdaId": "244",
-    "phone": "97142688244"
+    "phone": "042688244"
   },
   {
     "slug": "emirates-international-school",
     "name": "Emirates International School L.L.C.",
     "area": "Umm Suqeim First",
     "curricula": [
-      "IB",
-      "British"
+      "British",
+      "IB"
     ],
     "khdaRating": "Very Good",
     "feeMinAED": 37749,
@@ -1503,7 +1483,7 @@
     "gradeRange": "FS 1 - Year 13",
     "website": "https://www.eischools.ae",
     "address": "Umm Suqeim First, Dubai",
-    "description": "IB and British curriculum school in Umm Suqeim First, serving FS 1 - Year 13. Rated Very Good in its latest KHDA inspection.",
+    "description": "British and IB curriculum school in Umm Suqeim First, serving FS 1 - Year 13. Rated Very Good in its latest KHDA inspection.",
     "khdaId": "291",
     "phone": "043489804"
   },
@@ -1518,10 +1498,10 @@
     "feeMinAED": 28324,
     "feeMaxAED": 85976,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": ",FS 1 - Year 13",
+    "gradeRange": "FS 1 - Year 13",
     "website": "https://www.eischools.ae",
     "address": "Meadows, Dubai",
-    "description": "IB curriculum school in Meadows, serving ,FS 1 - Year 13. Rated Very Good in its latest KHDA inspection.",
+    "description": "IB curriculum school in Meadows, serving FS 1 - Year 13. Rated Very Good in its latest KHDA inspection.",
     "khdaId": "186",
     "phone": "043629009"
   },
@@ -1592,10 +1572,10 @@
     "feeMinAED": 33153,
     "feeMaxAED": 63457,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "Pre Primary - Grade 12,Grade 11 - Grade 12",
+    "gradeRange": "Pre Primary - Grade 12, Grade 11 - Grade 12",
     "website": "https://www.gemsakns.net",
     "address": "Al Warqa Fourth, Dubai",
-    "description": "American and IB curriculum school in Al Warqa Fourth, serving Pre Primary - Grade 12,Grade 11 - Grade 12. Rated Good in its latest KHDA inspection.",
+    "description": "American and IB curriculum school in Al Warqa Fourth, serving Pre Primary - Grade 12, Grade 11 - Grade 12. Rated Good in its latest KHDA inspection.",
     "khdaId": "268",
     "phone": "97142173900"
   },
@@ -1629,10 +1609,10 @@
     "feeMinAED": 64665,
     "feeMaxAED": 93300,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "KG 1 - Grade 12,Grade 11 - Grade 12",
+    "gradeRange": "KG 1 - Grade 12, Grade 11 - Grade 12",
     "website": "https://www.gemsaa-dubai.com",
     "address": "Al Barsha South First, Dubai",
-    "description": "American and IB curriculum school in Al Barsha South First, serving KG 1 - Grade 12,Grade 11 - Grade 12. Rated Outstanding in its latest KHDA inspection.",
+    "description": "American and IB curriculum school in Al Barsha South First, serving KG 1 - Grade 12, Grade 11 - Grade 12. Rated Outstanding in its latest KHDA inspection.",
     "khdaId": "262",
     "phone": "97147049777"
   },
@@ -1789,10 +1769,10 @@
     "feeMinAED": 40000,
     "feeMaxAED": 50000,
     "feeNote": "Published KHDA range, 2025-2026",
-    "gradeRange": "FS 1 - Year 13,",
+    "gradeRange": "FS 1 - Year 13",
     "website": "https://www.gemsmetropoleschool-alwaha.com",
     "address": "Emirates Road, Dubai",
-    "description": "British curriculum school in Emirates Road, serving FS 1 - Year 13,. Rated Good in its latest KHDA inspection.",
+    "description": "British curriculum school in Emirates Road, serving FS 1 - Year 13. Rated Good in its latest KHDA inspection.",
     "khdaId": "5578"
   },
   {
@@ -1825,7 +1805,7 @@
     "feeMinAED": 30272,
     "feeMaxAED": 73876,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "Grade 6 - Grade 12,Pre Primary - Grade 12",
+    "gradeRange": "Grade 6 - Grade 12, Pre Primary - Grade 12",
     "website": "https://www.gemsmodernacademy-dubai.com",
     "address": "Nadd al Shiba First, Dubai",
     "description": "One of Dubai's largest CBSE curriculum schools, offering both CBSE and IB Diploma streams at senior level.",
@@ -1837,8 +1817,8 @@
     "name": "GEMS New Millennium School L.L.C",
     "area": "Al Khail",
     "curricula": [
-      "Indian",
-      "British"
+      "British",
+      "Indian"
     ],
     "khdaRating": "Very Good",
     "feeMinAED": 22612,
@@ -1847,7 +1827,7 @@
     "gradeRange": "Pre Primary - Grade 12",
     "website": "https://www.gemsnms-alkhail.com",
     "address": "Al Khail, Dubai",
-    "description": "Indian and British curriculum school in Al Khail, serving Pre Primary - Grade 12. Rated Very Good in its latest KHDA inspection.",
+    "description": "British and Indian curriculum school in Al Khail, serving Pre Primary - Grade 12. Rated Very Good in its latest KHDA inspection.",
     "khdaId": "4427",
     "phone": "044452900"
   },
@@ -1935,16 +1915,35 @@
     "feeMinAED": 39414,
     "feeMaxAED": 91093,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": ",ECC (1-2) - Year 13",
+    "gradeRange": "ECC (1-2) - Year 13",
     "website": "https://www.gemswellingtonacademy-dso.com",
     "address": "Dubai Silicon Oasis, Dubai",
-    "description": "British and IB curriculum school in Dubai Silicon Oasis, serving ,ECC (1-2) - Year 13. Rated Very Good in its latest KHDA inspection.",
+    "description": "British and IB curriculum school in Dubai Silicon Oasis, serving ECC (1-2) - Year 13. Rated Very Good in its latest KHDA inspection.",
     "khdaId": "4407",
     "phone": "97145159000"
   },
   {
+    "slug": "gems-wellington-international-school-dubai",
+    "name": "GEMS Wellington International School - Dubai Branch",
+    "area": "Al Safouh First",
+    "curricula": [
+      "British",
+      "IB"
+    ],
+    "khdaRating": "Outstanding",
+    "feeMinAED": 46436,
+    "feeMaxAED": 103399,
+    "feeNote": "Published KHDA range, 2023-2024",
+    "gradeRange": "FS 1 - Year 13, Year 12 - Year 13",
+    "website": "https://www.wellingtoninternationalschool.com",
+    "address": "Al Safouh First, Dubai",
+    "description": "British and IB curriculum school in Al Safouh First, serving FS 1 - Year 13, Year 12 - Year 13. Rated Outstanding in its latest KHDA inspection.",
+    "khdaId": "272",
+    "phone": "043073000"
+  },
+  {
     "slug": "gems-wellington-academy-al-khail",
-    "name": "GEMS Wellington Academy Al Khail L.L.C",
+    "name": "Gems Wellington L.L.C - Dubai Hills",
     "area": "Al Khail",
     "curricula": [
       "British"
@@ -1959,25 +1958,6 @@
     "description": "British curriculum school in Al Khail, serving ECC (2-3) - Year 13. Rated Very Good in its latest KHDA inspection.",
     "khdaId": "4432",
     "phone": "045129100"
-  },
-  {
-    "slug": "gems-wellington-international-school-dubai",
-    "name": "GEMS Wellington International School - Dubai Branch",
-    "area": "Al Safouh First",
-    "curricula": [
-      "IB",
-      "British"
-    ],
-    "khdaRating": "Outstanding",
-    "feeMinAED": 46436,
-    "feeMaxAED": 103399,
-    "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "FS 1 - Year 13,Year 12 - Year 13",
-    "website": "https://www.wellingtoninternationalschool.com",
-    "address": "Al Safouh First, Dubai",
-    "description": "IB and British curriculum school in Al Safouh First, serving FS 1 - Year 13,Year 12 - Year 13. Rated Outstanding in its latest KHDA inspection.",
-    "khdaId": "272",
-    "phone": "043073000"
   },
   {
     "slug": "gems-winchester-school",
@@ -2195,21 +2175,38 @@
     "phone": "97143473333"
   },
   {
+    "slug": "harrow-international-school",
+    "name": "Harrow International School L.L.C",
+    "area": "Al Barsha Second",
+    "curricula": [
+      "British"
+    ],
+    "khdaRating": "Not rated",
+    "feeMinAED": 0,
+    "feeMaxAED": 0,
+    "feeNote": "Fees not published by KHDA",
+    "gradeRange": "",
+    "website": "",
+    "address": "Al Barsha Second, Dubai",
+    "description": "British curriculum school in Al Barsha Second.",
+    "khdaId": "5605"
+  },
+  {
     "slug": "hartland-international-school-fz",
     "name": "Hartland International School - FZ",
     "area": "Meydan City",
     "curricula": [
-      "IB",
-      "British"
+      "British",
+      "IB"
     ],
     "khdaRating": "Very Good",
     "feeMinAED": 43328,
     "feeMaxAED": 92803,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "FS 1 - Year 13,Grade 12 - Grade 13",
+    "gradeRange": "FS 1 - Year 13, Grade 12 - Grade 13",
     "website": "https://hartlandinternational.com",
     "address": "Meydan City, Dubai",
-    "description": "IB and British curriculum school in Meydan City, serving FS 1 - Year 13,Grade 12 - Grade 13. Rated Very Good in its latest KHDA inspection.",
+    "description": "British and IB curriculum school in Meydan City, serving FS 1 - Year 13, Grade 12 - Grade 13. Rated Very Good in its latest KHDA inspection.",
     "khdaId": "4448",
     "phone": "97144079444"
   },
@@ -2266,23 +2263,6 @@
     "description": "UAE MOE curriculum school in Al Karama, serving KG 1 - Grade 12. Rated Acceptable in its latest KHDA inspection.",
     "khdaId": "5523",
     "phone": "97143482255"
-  },
-  {
-    "slug": "horizon-english-school-town-square",
-    "name": "Horizon English School Town Square",
-    "area": "Dubai Land",
-    "curricula": [
-      "British"
-    ],
-    "khdaRating": "Not rated",
-    "feeMinAED": 0,
-    "feeMaxAED": 0,
-    "feeNote": "Fees not published by KHDA",
-    "gradeRange": "",
-    "website": "",
-    "address": "Dubai Land, Dubai",
-    "description": "British curriculum school in Dubai Land.",
-    "khdaId": "5606"
   },
   {
     "slug": "horizon-international-school",
@@ -2559,17 +2539,17 @@
     "name": "Jumeirah English Speaking School (Br)",
     "area": "Arabian Ranches",
     "curricula": [
-      "IB",
-      "British"
+      "British",
+      "IB"
     ],
     "khdaRating": "Outstanding",
     "feeMinAED": 48330,
     "feeMaxAED": 105607,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "FS 1 - Year 11,Grade 12 - Grade 13",
+    "gradeRange": "FS 1 - Year 11, Grade 12 - Grade 13",
     "website": "https://www.jess.sch.ae",
     "address": "Arabian Ranches, Dubai",
-    "description": "IB and British curriculum school in Arabian Ranches, serving FS 1 - Year 11,Grade 12 - Grade 13. Rated Outstanding in its latest KHDA inspection.",
+    "description": "British and IB curriculum school in Arabian Ranches, serving FS 1 - Year 11, Grade 12 - Grade 13. Rated Outstanding in its latest KHDA inspection.",
     "khdaId": "206",
     "phone": "97143619019"
   },
@@ -2824,6 +2804,23 @@
     "phone": "97142883303"
   },
   {
+    "slug": "najmara",
+    "name": "Najmara",
+    "area": "Sheikh Zayed Road",
+    "curricula": [
+      "American"
+    ],
+    "khdaRating": "Not rated",
+    "feeMinAED": 0,
+    "feeMaxAED": 0,
+    "feeNote": "Fees not published by KHDA",
+    "gradeRange": "Pre Primary - Grade 2",
+    "website": "https://braverybeginswithin.com",
+    "address": "Sheikh Zayed Road, Dubai",
+    "description": "American curriculum school in Sheikh Zayed Road, serving Pre Primary - Grade 2.",
+    "khdaId": "5600"
+  },
+  {
     "slug": "national-charity-school-primary",
     "name": "national charity school primary",
     "area": "Abu Hail",
@@ -2895,6 +2892,24 @@
     "phone": "97142824313"
   },
   {
+    "slug": "new-world-school-private",
+    "name": "New World School Private L.L.C",
+    "area": "Al Twar First",
+    "curricula": [
+      "UAE MOE"
+    ],
+    "khdaRating": "Acceptable",
+    "feeMinAED": 19530,
+    "feeMaxAED": 19530,
+    "feeNote": "Published KHDA range, 2018-2019",
+    "gradeRange": "Grade 12 - Grade 12",
+    "website": "https://www.nwps.ae",
+    "address": "Al Twar First, Dubai",
+    "description": "UAE MOE curriculum school in Al Twar First, serving Grade 12 - Grade 12. Rated Acceptable in its latest KHDA inspection.",
+    "khdaId": "251",
+    "phone": "97142610033"
+  },
+  {
     "slug": "newlands-school-br-of-beaconhouse-education-investments",
     "name": "Newlands School (BR of Beaconhouse Education Investments L.L.C)",
     "area": "Al Warqa First",
@@ -2942,10 +2957,10 @@
     "feeMinAED": 68026,
     "feeMaxAED": 105288,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "FS 1 - Year 11,Year 12 - Year 13",
+    "gradeRange": "FS 1 - Year 11, Year 12 - Year 13",
     "website": "https://www.nasdubai.ae",
     "address": "Al Barsha Second, Dubai",
-    "description": "British and IB curriculum school in Al Barsha Second, serving FS 1 - Year 11,Year 12 - Year 13. Rated Outstanding in its latest KHDA inspection.",
+    "description": "British and IB curriculum school in Al Barsha Second, serving FS 1 - Year 11, Year 12 - Year 13. Rated Outstanding in its latest KHDA inspection.",
     "khdaId": "4441",
     "phone": "97142199999"
   },
@@ -3001,7 +3016,7 @@
     "address": "Al Qouz Fourth, Dubai",
     "description": "British curriculum school in Al Qouz Fourth, serving FS 1 - Year 6. Rated Acceptable in its latest KHDA inspection.",
     "khdaId": "5477",
-    "phone": "971433339"
+    "phone": "043333911"
   },
   {
     "slug": "our-own-high-school-dubai",
@@ -3122,10 +3137,10 @@
     "feeMinAED": 20061,
     "feeMaxAED": 42987,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "Pre Primary - Grade 12,Grade 11 - Grade 12",
+    "gradeRange": "Pre Primary - Grade 12, Grade 11 - Grade 12",
     "website": "https://www.ppsdubai.org",
     "address": "Muhaisnah First, Dubai",
-    "description": "American and IB curriculum school in Muhaisnah First, serving Pre Primary - Grade 12,Grade 11 - Grade 12. Rated Good in its latest KHDA inspection.",
+    "description": "American and IB curriculum school in Muhaisnah First, serving Pre Primary - Grade 12, Grade 11 - Grade 12. Rated Good in its latest KHDA inspection.",
     "khdaId": "261",
     "phone": "97142646202"
   },
@@ -3255,6 +3270,23 @@
     "phone": "97144429765"
   },
   {
+    "slug": "rashid-and-latifa-school",
+    "name": "Rashid and Latifa School",
+    "area": "Nadd al Shiba First",
+    "curricula": [
+      "British"
+    ],
+    "khdaRating": "Not rated",
+    "feeMinAED": 0,
+    "feeMaxAED": 0,
+    "feeNote": "Fees not published by KHDA",
+    "gradeRange": "FS 1 - Year 6",
+    "website": "",
+    "address": "Nadd al Shiba First, Dubai",
+    "description": "British curriculum school in Nadd al Shiba First, serving FS 1 - Year 6.",
+    "khdaId": "5595"
+  },
+  {
     "slug": "regent-international-private-school",
     "name": "Regent International Private School L.L.C",
     "area": "Al Barsha Second",
@@ -3271,24 +3303,6 @@
     "description": "British curriculum school in Al Barsha Second, serving FS 1 - Year 13. Rated Very Good in its latest KHDA inspection.",
     "khdaId": "271",
     "phone": "97143608830"
-  },
-  {
-    "slug": "renaissance-school",
-    "name": "Renaissance School L.L.C",
-    "area": "Dubai Sports City",
-    "curricula": [
-      "American"
-    ],
-    "khdaRating": "Acceptable",
-    "feeMinAED": 36050,
-    "feeMaxAED": 56650,
-    "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "ECC (2-3) - Grade 8",
-    "website": "https://www.renaissanceschool.ae",
-    "address": "Dubai Sports City, Dubai",
-    "description": "American curriculum school in Dubai Sports City, serving ECC (2-3) - Grade 8. Rated Acceptable in its latest KHDA inspection.",
-    "khdaId": "5520",
-    "phone": "97145897717"
   },
   {
     "slug": "repton-al-barsha-fz",
@@ -3320,10 +3334,10 @@
     "feeMinAED": 55865,
     "feeMaxAED": 102753,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "FS 1 - Year 13,FS 1 - Year 13,FS 1 - Year 13",
+    "gradeRange": "FS 1 - Year 13",
     "website": "https://www.reptondubai.org",
     "address": "Nadd al Shiba Third, Dubai",
-    "description": "IB and British curriculum school in Nadd al Shiba Third, serving FS 1 - Year 13,FS 1 - Year 13,FS 1 - Year 13. Rated Outstanding in its latest KHDA inspection.",
+    "description": "IB and British curriculum school in Nadd al Shiba Third, serving FS 1 - Year 13. Rated Outstanding in its latest KHDA inspection.",
     "khdaId": "356",
     "phone": "800 REPTON (737866)"
   },
@@ -3400,7 +3414,7 @@
   },
   {
     "slug": "safa-british-school",
-    "name": "Safa British School",
+    "name": "Safa British School L.L.C",
     "area": "Al Safa First",
     "curricula": [
       "British"
@@ -3418,7 +3432,7 @@
   },
   {
     "slug": "safa-community-school",
-    "name": "Safa Community School",
+    "name": "Safa Community School LLC",
     "area": "Al Barsha South First",
     "curricula": [
       "British",
@@ -3428,10 +3442,10 @@
     "feeMinAED": 53187,
     "feeMaxAED": 89440,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": ",FS 1 - Year 13",
+    "gradeRange": "FS 1 - Year 13",
     "website": "https://www.safacommunityschool.com",
     "address": "Al Barsha South First, Dubai",
-    "description": "British and IB curriculum school in Al Barsha South First, serving ,FS 1 - Year 13. Rated Outstanding in its latest KHDA inspection.",
+    "description": "British and IB curriculum school in Al Barsha South First, serving FS 1 - Year 13. Rated Outstanding in its latest KHDA inspection.",
     "khdaId": "4443",
     "phone": "97143851810"
   },
@@ -3530,8 +3544,8 @@
     "name": "Springdales School L.L.C",
     "area": "Al Qouz Fourth",
     "curricula": [
-      "Indian",
-      "British"
+      "British",
+      "Indian"
     ],
     "khdaRating": "Good",
     "feeMinAED": 19378,
@@ -3540,7 +3554,7 @@
     "gradeRange": "Pre Primary - Grade 12",
     "website": "https://www.springdalesdubai.com",
     "address": "Al Qouz Fourth, Dubai",
-    "description": "Indian and British curriculum school in Al Qouz Fourth, serving Pre Primary - Grade 12. Rated Good in its latest KHDA inspection.",
+    "description": "British and Indian curriculum school in Al Qouz Fourth, serving Pre Primary - Grade 12. Rated Good in its latest KHDA inspection.",
     "khdaId": "4425",
     "phone": "97143381311"
   },
@@ -3621,17 +3635,17 @@
     "name": "Sunmarke School FZE",
     "area": "Al Khail",
     "curricula": [
-      "IB",
-      "British"
+      "British",
+      "IB"
     ],
     "khdaRating": "Very Good",
     "feeMinAED": 60228,
     "feeMaxAED": 106475,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "FS 1 - Year 13,Year 12 - Year 13",
+    "gradeRange": "FS 1 - Year 13, Year 12 - Year 13",
     "website": "https://www.sunmarkedubai.com",
     "address": "Al Khail, Dubai",
-    "description": "IB and British curriculum school in Al Khail, serving FS 1 - Year 13,Year 12 - Year 13. Rated Very Good in its latest KHDA inspection.",
+    "description": "British and IB curriculum school in Al Khail, serving FS 1 - Year 13, Year 12 - Year 13. Rated Very Good in its latest KHDA inspection.",
     "khdaId": "5475"
   },
   {
@@ -3675,17 +3689,17 @@
     "name": "The Aquila School",
     "area": "Dubai Land",
     "curricula": [
-      "IB",
-      "British"
+      "British",
+      "IB"
     ],
     "khdaRating": "Good",
     "feeMinAED": 47555,
     "feeMaxAED": 77876,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "FS 1 - Year 13,FS 1 - Year 13",
+    "gradeRange": "FS 1 - Year 13",
     "website": "https://www.theaquilaschool.com",
     "address": "Dubai Land, Dubai",
-    "description": "IB and British curriculum school in Dubai Land, serving FS 1 - Year 13,FS 1 - Year 13. Rated Good in its latest KHDA inspection.",
+    "description": "British and IB curriculum school in Dubai Land, serving FS 1 - Year 13. Rated Good in its latest KHDA inspection.",
     "khdaId": "5509",
     "phone": "97145862700"
   },
@@ -3760,6 +3774,24 @@
     "description": "British curriculum school in Umm Suqeim First, serving FS 1 - Year 13. Rated Very Good in its latest KHDA inspection.",
     "khdaId": "278",
     "phone": "043943465"
+  },
+  {
+    "slug": "the-fifth-dimension-elementary-school",
+    "name": "The Fifth Dimension Elementary School L.L.C",
+    "area": "Nadd al Shiba Fourth",
+    "curricula": [
+      "American"
+    ],
+    "khdaRating": "Weak",
+    "feeMinAED": 34000,
+    "feeMaxAED": 37500,
+    "feeNote": "Published KHDA range, 2023-2024",
+    "gradeRange": "Pre Primary - Grade 5",
+    "website": "https://www.fifthdimension.ae",
+    "address": "Nadd al Shiba Fourth, Dubai",
+    "description": "American curriculum school in Nadd al Shiba Fourth, serving Pre Primary - Grade 5. Rated Weak in its latest KHDA inspection.",
+    "khdaId": "5550",
+    "phone": "97145918182"
   },
   {
     "slug": "the-indian-academy",
@@ -3972,10 +4004,10 @@
     "feeMinAED": 36310,
     "feeMaxAED": 79790,
     "feeNote": "Published KHDA range, 2023-2024",
-    "gradeRange": "FS 1 - Year 13,Grade 10 - Grade 12",
+    "gradeRange": "FS 1 - Year 13, Grade 10 - Grade 12",
     "website": "https://www.srsdubai.ae",
     "address": "Al Warqa Fourth, Dubai",
-    "description": "British curriculum school in Al Warqa Fourth, serving FS 1 - Year 13,Grade 10 - Grade 12. Rated Good in its latest KHDA inspection.",
+    "description": "British curriculum school in Al Warqa Fourth, serving FS 1 - Year 13, Grade 10 - Grade 12. Rated Good in its latest KHDA inspection.",
     "khdaId": "317",
     "phone": "97146011011"
   },
@@ -4013,7 +4045,7 @@
     "address": "Al Nahda Second, Dubai",
     "description": "British curriculum school in Al Nahda Second, serving FS 1 - Year 13. Rated Good in its latest KHDA inspection.",
     "khdaId": "282",
-    "phone": "97142678444"
+    "phone": "048217444"
   },
   {
     "slug": "the-westminster-school-dubai",
@@ -4108,7 +4140,7 @@
   },
   {
     "slug": "vernus-international-primary-school-fzco",
-    "name": "Vernus International Primary School - FZCO",
+    "name": "Vernus International School - FZCO",
     "area": "Dubai Silicon Oasis",
     "curricula": [
       "American"

@@ -153,7 +153,7 @@ interface ListingRow {
 }
 
 function parseListing(html: string): ListingRow[] {
-  const cards = html.split(/(?=<div data-schoolid=')/).slice(1);
+  const cards = html.split(/(?=<div [^>]*data-schoolid=')/).slice(1);
   const rows: ListingRow[] = [];
 
   for (const card of cards) {
@@ -161,6 +161,8 @@ function parseListing(html: string): ListingRow[] {
     const khdaId = pick(card, /data-schoolid='(\d+)'/);
     const centerId = pick(card, /data-educationcenterid='(\d+)'/);
     if (!name || !khdaId || !centerId) continue;
+    // The 2026 directory lists a few schools twice; one row per KHDA id.
+    if (rows.some((r) => r.khdaId === khdaId)) continue;
 
     rows.push({
       khdaId,
@@ -259,6 +261,16 @@ function normalizeUrl(raw: string | null): string {
   return /^https?:\/\//i.test(trimmed) ? trimmed : `https://${trimmed}`;
 }
 
+/** The current file, by KHDA id, so a refresh can keep slugs and names. */
+async function previousByKhdaId(): Promise<Map<string, School>> {
+  try {
+    const prev = JSON.parse(await readFile(OUT_FILE, "utf8")) as School[];
+    return new Map(prev.map((s) => [s.khdaId, s]));
+  } catch {
+    return new Map(); // first run
+  }
+}
+
 async function existingDescriptions(): Promise<Map<string, string>> {
   const map = new Map<string, string>();
   try {
@@ -311,20 +323,42 @@ async function main() {
   });
 
   const carried = await existingDescriptions();
-  const usedSlugs = new Set<string>();
+  const prevById = await previousByKhdaId();
+  // Reserve every existing slug first, so a new school's generated slug can
+  // never push an existing one onto a new URL.
+  const usedSlugs = new Set<string>(
+    rows.map((r) => prevById.get(r.khdaId)?.slug).filter((s): s is string => !!s)
+  );
   const schools: School[] = [];
 
   rows.forEach((row, i) => {
-    const d = details[i];
+    const prev = prevById.get(row.khdaId);
+    // A failed detail fetch must not wipe what we already hold: keep the
+    // previous rating, fees and website rather than writing "Not rated".
+    const d: DetailInfo | null = details[i] ?? (prev ? {
+      khdaRating: prev.khdaRating as KhdaRating,
+      feeAvg: null,
+      email: null,
+      principal: null,
+      feeMin: prev.feeMinAED,
+      feeMax: prev.feeMaxAED,
+      website: prev.website || null,
+      inspectionYear: prev.feeNote.match(/\d{4}-\d{4}/)?.[0] ?? null,
+    } : null);
     const area = titleCase(row.area);
     const curricula = normalizeCurricula(row.rawCurriculum);
     const khdaRating = d?.khdaRating ?? "Not rated";
     const gradeRange = formatGradeRange(row.gradeRange);
+    // KHDA sometimes switches a name to ALL CAPS; keep the readable one we had.
+    const name = prev && !/[a-z]/.test(row.name) ? prev.name : row.name;
 
-    let slug = slugify(row.name);
-    if (!slug) slug = `school-${row.khdaId}`;
-    if (usedSlugs.has(slug)) slug = `${slug}-${row.khdaId}`;
-    usedSlugs.add(slug);
+    // An existing school keeps its slug, so a KHDA rename never breaks its URL.
+    let slug = prev?.slug;
+    if (!slug) {
+      slug = slugify(name) || `school-${row.khdaId}`;
+      if (usedSlugs.has(slug)) slug = `${slug}-${row.khdaId}`;
+      usedSlugs.add(slug);
+    }
 
     // KHDA occasionally publishes a placeholder lower bound (one school lists
     // "AED 1"). No Dubai school charges under AED 1,000/year, so treat anything
@@ -336,7 +370,7 @@ async function main() {
 
     schools.push({
       slug,
-      name: row.name,
+      name,
       area,
       curricula,
       khdaRating,
@@ -352,13 +386,14 @@ async function main() {
       website: normalizeUrl(d?.website ?? null),
       address: area ? `${area}, Dubai` : "Dubai",
       description:
-        carried.get(row.name.toLowerCase()) ??
+        carried.get(name.toLowerCase()) ??
+        carried.get((prev?.name ?? "").toLowerCase()) ??
         factualSummary({ curricula, area, gradeRange, khdaRating }),
       khdaId: row.khdaId,
       // Deliberately omitting the staff email and principal name KHDA also
       // publishes: personal data the app has no use for, and this JSON is
       // shipped to the browser.
-      ...(row.phone ? { phone: row.phone } : {}),
+      ...(row.phone || prev?.phone ? { phone: row.phone || prev?.phone } : {}),
     });
   });
 
