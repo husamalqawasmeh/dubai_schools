@@ -3597,6 +3597,7 @@ a.idcard:hover h2 { color: var(--on-accent); }
   font-family: var(--display); font-size: 11.5px; font-weight: 700;
   color: var(--accent) !important; margin-left: 8px; white-space: nowrap;
 }
+.newssum { display: block; font-size: 13px; line-height: 1.45; color: var(--ink-2); margin-top: 2px; }
 
 /* Narrow: the date and source stack above the headline rather than squeezing
    three columns into a phone. */

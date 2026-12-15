@@ -2,7 +2,7 @@
 import { newsDate, newsHref, type NewsRow } from "../lib/newsfeed";
 
 /**
- * One line per story: date, source, headline.
+ * One line per story: date, source, headline, with its one-line summary under it.
  *
  * A list rather than cards. These are one-line items whose whole content is the
  * headline, and a card around each turned a day's news into a page of scrolling
@@ -42,6 +42,7 @@ const { items, empty } = Astro.props;
             {r.school_name && r.slug && (
               <a class="newsschool" href={`/schools/${r.slug}`}>{r.school_name}</a>
             )}
+            {r.body?.trim() && <span class="newssum">{r.body}</span>}
           </span>
         </li>
       );
