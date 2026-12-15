@@ -39,7 +39,7 @@ export interface Candidate {
 
 /** How many survive to the summariser. The model call is the only part that
  *  costs money, so the cheap filters run first. */
-const MAX_CANDIDATES = 30;
+const MAX_CANDIDATES = 60;
 
 /** Cheap relevance gate, before anything is paid for. A headline about a
  *  school in London is not news for this site. */
@@ -151,7 +151,7 @@ export async function scanNews(all: Candidate[]): Promise<ScanResult> {
 /**
  * One model call for the whole batch. Asking per item would be thirty calls to
  * write thirty sentences, and the model is better at judging relevance when it
- * can see the day's stories together.
+ * can see the week's stories together.
  */
 async function summarise(
   items: Candidate[]
@@ -167,7 +167,7 @@ async function summarise(
     .map((c, i) => `${i}. ${c.headline}  [${c.source}, ${c.published}]`)
     .join("\n");
 
-  const prompt = `Below are today's news headlines that mention Dubai and schooling.
+  const prompt = `Below are this week's news headlines that mention Dubai and schooling.
 
 For each one that is genuinely about schools or schooling in Dubai, write a
 one or two sentence summary of what happened, in plain English, for parents
@@ -194,7 +194,7 @@ ${list}`;
       },
       body: JSON.stringify({
         model: "claude-opus-5",
-        max_tokens: 3000,
+        max_tokens: 6000,
         messages: [{ role: "user", content: prompt }],
       }),
     });

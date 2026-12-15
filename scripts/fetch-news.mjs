@@ -15,14 +15,14 @@
  * no database, so it can be run by hand to see what the scan would find.
  */
 const QUERIES = [
-  "KHDA when:2d",
-  "Dubai schools when:2d",
-  "Dubai school fees when:2d",
-  "Dubai private school inspection when:2d",
-  "Dubai school term dates when:2d",
+  "KHDA when:7d",
+  "Dubai schools when:7d",
+  "Dubai school fees when:7d",
+  "Dubai private school inspection when:7d",
+  "Dubai school term dates when:7d",
 ];
 
-const MAX_PER_QUERY = 25;
+const MAX_PER_QUERY = 50;
 
 const decode = (s) =>
   s
@@ -83,8 +83,12 @@ const seen = new Set();
 const items = [];
 for (const q of QUERIES) {
   for (const c of await fetchFeed(q)) {
-    if (seen.has(c.url)) continue;
+    // By headline too: over a week, directory pages ("UAE Schools - Reviews,
+    // Fees…") reappear under a new URL every day.
+    const h = c.headline.toLowerCase();
+    if (seen.has(c.url) || seen.has(h)) continue;
     seen.add(c.url);
+    seen.add(h);
     items.push(c);
   }
 }

@@ -1,12 +1,12 @@
-name: Morning news scan
+name: Weekly news scan
 
-# 03:10 UTC is 07:10 in Dubai — after the local papers have published and
-# before the school run, so the digest is waiting when it is worth reading.
+# Every Friday at 03:10 UTC (07:10 in Dubai), covering the past seven days.
+# The digest lands in the inbox for approval; nothing publishes on its own.
 # GitHub's scheduler is best-effort and can run late under load; nothing here
 # depends on the exact minute.
 on:
   schedule:
-    - cron: "10 3 * * *"
+    - cron: "10 3 * * 5"
   workflow_dispatch:
 
 jobs:
@@ -21,7 +21,7 @@ jobs:
 
       # Fetching happens here rather than in the Worker: Google answers
       # Cloudflare's egress with 503, and this runner's egress it will serve.
-      - name: Fetch the morning's headlines
+      - name: Fetch the week's headlines
         run: node scripts/fetch-news.mjs > items.json
 
       - name: Send them for review
